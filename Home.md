@@ -4,7 +4,7 @@ Java Script Rock paper scissors game.
 Refer to this game to create your own in the google chrome developer console!  
 
 
-***js
+```javascript
 
 var userChoice = prompt(“Do you choose rock, paper or scissors?”);
 var computerChoice = Math.random();
@@ -61,4 +61,4 @@ else if(choice1===“scissors”)
 
 compare(userChoice,computerChoice);
 
-***
+```
