@@ -2,7 +2,7 @@ Welcome to the Educational-2-jQuery wiki!
 
 # If Statements
 
-If statements let you conditionally execute blocks of code.
+"If" statements let you conditionally execute blocks of code.
 
 Example:
 ```javascript
