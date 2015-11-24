@@ -1,8 +1,10 @@
 Welcome to the Educational-2-jQuery wiki!
 
+In order to build a program there are few fundamental topics that we will briefly explain that will greatly improve the functionality of your programs.  
+
 # If Statements
 
-"If" statements let you conditionally execute blocks of code.
+_If_ statements let you conditionally execute blocks of code.
 
 Example:
 ```javascript
