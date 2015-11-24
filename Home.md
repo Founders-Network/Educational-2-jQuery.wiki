@@ -1,6 +1,6 @@
 Welcome to the Educational-2-jQuery wiki!
 
-### In order to build a program there are few fundamental topics that we will briefly explain that will greatly improve the functionality of your programs.  
+### In order to build a program there are few fundamental topics that we will briefly explain that will greatly improve the functionality of your programs:  
 
 # If Statements
 
