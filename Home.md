@@ -146,14 +146,16 @@ Java Script Rock paper scissors game:
 
 var userChoice = prompt("Do you choose rock, paper or scissors?");
 var computerChoice = Math.random();
+var x = .33
+var y = .67
 console.log(computerChoice);
 
-if(computerChoice<= .33)
+if(computerChoice<= x)
 {	
 computerChoice = "rock"
 }
 
-else if(computerChoice > .33  && computerChoice< .67)
+else if(computerChoice > x  && computerChoice< y)
 {
 computerChoice = "paper"
 }
