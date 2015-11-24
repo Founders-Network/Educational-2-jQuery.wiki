@@ -148,12 +148,12 @@ var userChoice = prompt("Do you choose rock, paper or scissors?");
 var computerChoice = Math.random();
 console.log(computerChoice);
 
-if(computerChoice<=.33)
+if(computerChoice<= .33)
 {	
 computerChoice = "rock"
 }
 
-else if(computerChoice >.33  && computerChoice<.67)
+else if(computerChoice > .33  && computerChoice< .67)
 {
 computerChoice = "paper"
 }
