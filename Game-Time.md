@@ -131,53 +131,56 @@ Remember this html from the last educational?
 	</div>
 	<script src="http://code.jquery.com/jquery-1.11.3.min.js"></script>
 	<script>
-            $(document).ready(function(){ })
+	
+// NOW IT'S YOUR TURN!! THIS IS WHERE YOU WILL BE USING JavaScript AND JQuery TO IMPLEMENT THE FUNCTIONALITY AND 
+// MAKE IT A FUN AND PRETTY GAME!
 
+         $(document).ready(function(){ })
         //A page can't be manipulated safely until the document is "ready."  
         //JQuery detects this state of readiness for you.   
         //So the event handlers and JQuery doe should be place inside {}.
+       var name;
+        // create a name variable
 
-		//////////////////////////////////////////////////////////////
-		// NOW IT'S YOUR TURN!! THIS IS WHERE YOU WILL BE USING JavaScript AND JQuery TO IMPLEMENT THE 
-        // FUNCTIONALITY AND MAKE IT A FUN AND PRETTY GAME!
-        // Ask the user for their name and change the .user-name
-		// paragraph to reflect it. If they don't enter a name, keep
-		// asking until they do.
-		//////////////////////////////////////////////////////////////
-		
-		//////////////////////////////////////////////////////////////
-		// Add a click event for the buttons in the .controls div
-		// 
-		// When the user clicks a button:
-		// - clear the previous game
-		// - get the user's choice
-		// - make a random computer choice
-		// - change the hand icons to reflect the choices
-		// - compute the winner
-		// - increment the win count for either the user or computer
-		// - make the winner bounce
-		// - make the background color of the page change depending on
-		//   who won
-		// 
-		//////////////////////////////////////////////////////////////
-		
-		function makeComputerChoice() {
+        // Ask the user for their name and change the .user-name, try creating a loop that lops while the username      //is empty first. 
+
+do{
+
+  }while();
+
+//Add a click event for the buttons in the .controls div
+$('.controls button').on('click',function(){}
+
+//clear the previous game  
+$('.user-hand, .computer-hand').removeClass('bounce');
+//create two variables, a userChoice and computerChoice one.  
+
+//change the hand icons for the user and the computer  
+
+// create winner variable that will store the result of the comparePlayers function.
+// using an if statement, increment the user's score if they win, or the computer's score if it wins. 
+// and add styles to winning hand and the change the background color.
+// If it is a tie then change the background color as well. 
+$('body').css('background-color', #F9F1A7');  
+
+// create a function that randomly generates the computers choice in the game. 
+              function makeComputerChoice() {
 			// picks a random number between 1 and 3 (inclusive)
 			var choice = Math.floor((Math.random() * 3) + 1);
 			
-			//////////////////////////////////////////////////////////////
-			// Use IF STATEMENTS to RETURN the computer choice 
-			// ("rock", "paper", or "scissors") based on the random number
-			//////////////////////////////////////////////////////////////
-		}
-		
-		function comparePlayers(user, computer) {
-			// user and computer are a string ("rock", "paper", or "scissors")
+			// Use if and else if statements to return the computer choice ("rock", "paper", or 
+                        // "scissors")based on the random number computed
 			
-			//////////////////////////////////////////////////////////////
-			// Use IF STATEMENTS to RETURN the winner
-			// ("Tie", "User", or "Computer") based on user and computer
-			//////////////////////////////////////////////////////////////
+		}  
+
+//create a function that compares the choice of the user to that of the computer which returns the winner
+//you are essentially programming the logic of the game, based on the rules. 
+
+		function comparePlayers(user, computer) {
+			// keep in mind user and computer are string ("rock", "paper", or "scissors") variables
+			// Use if, else if and else statements (hint: remember the nested statements we learnt                                 
+			// earlier!) to return the winner, or "tie" if it is a tie. 
+			
 		}
       
 	</script>
