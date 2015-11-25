@@ -300,6 +300,7 @@ change from one style to another. You can change as many CSS properties as
 you want and as many times as you want. In order to use the CSS animations, 
 you must first specify some keyframes for the animations. Keyframes hold what
 styles the element will have at certain times.  
+  
 		@-webkit-keyframes bounce {
 		  0%, 20%, 50%, 80%, 100% {
 		    -webkit-transform: translateY(0);
@@ -364,16 +365,17 @@ styles the element will have at certain times.
 
 
 		//////////////////////////////////////////////////////////////
-		// NOW IT'S YOUR TURN!!
-                //Ask the user for their name and change the .user-name
+		// NOW IT'S YOUR TURN!! THIS IS WHERE YOU WILL BE USING JavaScript AND JQuery TO IMPLEMENT THE 
+                // FUNCTIONALITY AND MAKE IT A FUN AND PRETTY GAME!
+                // 1) Ask the user for their name and change the .user-name
 		// paragraph to reflect it. If they don't enter a name, keep
 		// asking until they do.
 		//////////////////////////////////////////////////////////////
 		
 		//////////////////////////////////////////////////////////////
-		// Add a click event for the buttons in the .controls div
+		// 2) Add a click event for the buttons in the .controls div
 		// 
-		// When the user clicks a button:
+		// 3) When the user clicks a button:
 		// - clear the previous game
 		// - get the user's choice
 		// - make a random computer choice
