@@ -1,5 +1,3 @@
-## **Welcome to the Educational-2-jQuery wiki!**
-
 ### Before we get started, there are a few fundamental topics that we will briefly explain that will greatly improve the functionality of your programs:  
 
 # If Statements
