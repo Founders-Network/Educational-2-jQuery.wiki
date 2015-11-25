@@ -103,15 +103,13 @@ Remember this html from the last educational?
 			-webkit-animation: bounce 1.5s 3;
 					animation: bounce 1.5s 3;
 		}
-	</style>
-
+	   </style>
+        </head>
+      <body>
  //Above we are animating html elements, an animation lets an element gradually change from one style to another.  
  //You can change as many CSS properties as you want and as many times as you want. In order to use the CSS  
  //animations, you must first specify some keyframes for the animations. Keyframes hold what styles the element will  
- //have at certain times. 
-
-</head>
-<body>
+ //have at certain times.  
 	<h1>Rock Paper Scissors!</h1>
 	<div class="hands">
 		<div class="user-hand">
