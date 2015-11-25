@@ -210,6 +210,8 @@ Event methods in JQuery trigger or attach a function to an event handler for the
 
 List of Useful Methods  
 
+```JQuery 
+
 $(selector).action () 
        $ accesses JQuery (selector) used to find HTML elements .action() applies action to the elements 
 $(document).ready(function() prevents any code from running before document has loaded 
@@ -224,3 +226,5 @@ Math Object
 
     Math.floor() rounds a number down to the nearest integer 
     Math.random() returns a random number between 0 and 1
+
+```
