@@ -136,23 +136,27 @@ Remember this html from the last educational?
 // MAKE IT A FUN AND PRETTY GAME!
 
          $(document).ready(function(){ })
-        //A page can't be manipulated safely until the document is "ready."  
-        //JQuery detects this state of readiness for you.   
-        //So the event handlers and JQuery doe should be place inside {}.
-       var name;
-        // create a name variable
+//A page can't be manipulated safely until the document is "ready."  
+//JQuery detects this state of readiness for you.   
+//So the event handlers and JQuery doe should be place inside {}.
+// create a name variable  
 
-        // Ask the user for their name and change the .user-name, try creating a loop that lops while the username      //is empty first. 
+          var name;
+
+// Ask the user for their name and change the .user-name, try creating a loop that lops while the username is empty // first. 
 
 do{
 
   }while();
 
 //Add a click event for the buttons in the .controls div
+
 $('.controls button').on('click',function(){}
 
 //clear the previous game  
-$('.user-hand, .computer-hand').removeClass('bounce');
+
+$('.user-hand, .computer-hand').removeClass('bounce')
+
 //create two variables, a userChoice and computerChoice one.  
 
 //change the hand icons for the user and the computer  
@@ -161,15 +165,15 @@ $('.user-hand, .computer-hand').removeClass('bounce');
 // using an if statement, increment the user's score if they win, or the computer's score if it wins. 
 // and add styles to winning hand and the change the background color.
 // If it is a tie then change the background color as well. 
-$('body').css('background-color', #F9F1A7');  
+$('body').css('background-color', #F9F1A7')  
 
 // create a function that randomly generates the computers choice in the game. 
               function makeComputerChoice() {
-			// picks a random number between 1 and 3 (inclusive)
+// picks a random number between 1 and 3 (inclusive)
 			var choice = Math.floor((Math.random() * 3) + 1);
 			
-			// Use if and else if statements to return the computer choice ("rock", "paper", or 
-                        // "scissors")based on the random number computed
+// Use if and else if statements to return the computer choice ("rock", "paper", or 
+// "scissors")based on the random number computed
 			
 		}  
 
@@ -177,9 +181,7 @@ $('body').css('background-color', #F9F1A7');
 //you are essentially programming the logic of the game, based on the rules. 
 
 		function comparePlayers(user, computer) {
-			// keep in mind user and computer are string ("rock", "paper", or "scissors") variables
-			// Use if, else if and else statements (hint: remember the nested statements we learnt                                 
-			// earlier!) to return the winner, or "tie" if it is a tie. 
+// keep in mind user and computer are string ("rock", "paper", or "scissors") variables. Use if, else if and else  // statements (hint: remember the nested statements we learnt earlier!) to return the winner, or "tie" if it is a  // tie. 
 			
 		}
       
