@@ -2,4 +2,4 @@
 
 2) [JQuery](https://github.com/Founders-Network/Educational-2-jQuery/wiki/JQuery)  
 
-3) 
+3) [Game Time!](https://github.com/Founders-Network/Educational-2-jQuery/wiki/Game-Time)
