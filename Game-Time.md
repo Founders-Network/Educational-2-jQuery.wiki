@@ -64,11 +64,6 @@ Remember this html from the last educational?
 			opacity: 0.5;
 		}
 		
- //Here we animating html elements, an animation lets an element gradually change from one style to another. You can  
- //change as many CSS properties as you want and as many times as you want. In order to use the CSS animations, you  
- //must first specify some keyframes for the animations. Keyframes hold what styles the element will have at certain  
- //times.  
-  
 		@-webkit-keyframes bounce {
 		  0%, 20%, 50%, 80%, 100% {
 		    -webkit-transform: translateY(0);
@@ -109,6 +104,12 @@ Remember this html from the last educational?
 					animation: bounce 1.5s 3;
 		}
 	</style>
+
+ //Above we are animating html elements, an animation lets an element gradually change from one style to another.  
+ //You can change as many CSS properties as you want and as many times as you want. In order to use the CSS  
+ //animations, you must first specify some keyframes for the animations. Keyframes hold what styles the element will  
+ //have at certain times. 
+
 </head>
 <body>
 	<h1>Rock Paper Scissors!</h1>
