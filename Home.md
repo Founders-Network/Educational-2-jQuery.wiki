@@ -295,7 +295,11 @@ Remember this html from the last educational?
 			opacity: 0.5;
 		}
 		
-// here we animating html elements, an animation lets an element gradually change from one style to another. you can change as many CSS properties as you want and as many times as you want. In order to use the CSS animations, you must first specify some keyframes for the animations. Keyframes hold what styles the element will have at certain times.  
+// here we animating html elements, an animation lets an element gradually 
+change from one style to another. You can change as many CSS properties as 
+you want and as many times as you want. In order to use the CSS animations, 
+you must first specify some keyframes for the animations. Keyframes hold what
+styles the element will have at certain times.  
 		@-webkit-keyframes bounce {
 		  0%, 20%, 50%, 80%, 100% {
 		    -webkit-transform: translateY(0);
@@ -357,8 +361,11 @@ Remember this html from the last educational?
 	</div>
 	<script src="http://code.jquery.com/jquery-1.11.3.min.js"></script>
 	<script>
+
+
 		//////////////////////////////////////////////////////////////
-		// Ask the user for their name and change the .user-name
+		// NOW IT'S YOUR TURN!!
+                //Ask the user for their name and change the .user-name
 		// paragraph to reflect it. If they don't enter a name, keep
 		// asking until they do.
 		//////////////////////////////////////////////////////////////
