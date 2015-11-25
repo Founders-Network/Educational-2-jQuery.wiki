@@ -136,7 +136,7 @@ From the game-use-this-one.html:
 // NOW IT'S YOUR TURN!! THIS IS WHERE YOU WILL BE USING JavaScript AND JQuery TO IMPLEMENT THE FUNCTIONALITY AND 
 // MAKE IT A FUN AND PRETTY GAME!
 
-         $(document).ready(function(){ })
+         $(document).ready(function(){ 
 //A page can't be manipulated safely until the document is "ready."  
 //JQuery detects this state of readiness for you.   
 //So the event handlers and JQuery doe should be place inside {}.
@@ -147,8 +147,12 @@ From the game-use-this-one.html:
 // Ask the user for their name and change the .user-name, try creating a loop that lops while the username is empty // first. 
 
 do{
+        name = prompt("What's your name?");
+			}while(name == "");
 
-  }while();
+  }while(name == "");
+
+$('.user-name').html(name);
 
 //Add a click event for the buttons in the .controls div
 
@@ -160,13 +164,40 @@ $('.user-hand, .computer-hand').removeClass('bounce')
 
 //create two variables, a userChoice and computerChoice one.  
 
-//change the hand icons for the user and the computer  
+var userChoice = $(this).attr('value');
+var computerChoice = makeComputerChoice();  
 
-// create winner variable that will store the result of the comparePlayers function.
+//change the hand icons for the user and the computer  
+  
+$('.user-hand i').removeAttr('class').addClass('fa fa-hand-' + userChoice + '-o');
+$('.computer-hand i').removeAttr('class').addClass('fa fa-hand-' + computerChoice + '-o');  
+
+// create winner variable that will store the result of the comparePlayers function.  
+
+var winner = comparePlayers(userChoice, computerChoice);  
+
 // using an if statement, increment the user's score if they win, or the computer's score if it wins. 
 // and add styles to winning hand and the change the background color.
 // If it is a tie then change the background color as well. 
-$('body').css('background-color', '#F9F1A7');
+if (winner == "User") {
+					var oldUserScore = parseInt($('.user-score').html());
+					$('.user-score').html(oldUserScore + 1);
+					// adding styles
+					$('.user-hand').addClass('bounce');
+					$('body').css('background-color', '#A7F9AE');
+				} else if (winner == "Computer") {
+					// increment computer score
+					var oldComputerScore = parseInt($('.computer-score').html());
+					$('.computer-score').html(oldComputerScore + 1);
+					// adding styles
+					$('.computer-hand').addClass('bounce');
+					$('body').css('background-color', '#F9B7A7');
+				} else {
+                                       // If it is a tie then change the background color as well. 
+					$('body').css('background-color', '#F9F1A7');
+				}
+			});
+		});
   
 // create a function that randomly generates the computers choice in the game. 
               function makeComputerChoice() {
