@@ -366,8 +366,8 @@ styles the element will have at certain times.
 
 		//////////////////////////////////////////////////////////////
 		// NOW IT'S YOUR TURN!! THIS IS WHERE YOU WILL BE USING JavaScript AND JQuery TO IMPLEMENT THE 
-    // FUNCTIONALITY AND MAKE IT A FUN AND PRETTY GAME!
-    // Ask the user for their name and change the .user-name
+      // FUNCTIONALITY AND MAKE IT A FUN AND PRETTY GAME!
+      // Ask the user for their name and change the .user-name
 		// paragraph to reflect it. If they don't enter a name, keep
 		// asking until they do.
 		//////////////////////////////////////////////////////////////
