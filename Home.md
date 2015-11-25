@@ -110,7 +110,7 @@ The values 0 through 4 will be logged.
 **Note:** There are other loops that exist.
 
 
-<b>Functions</b>
+###Functions
 
 A function perferoms a specific task.  
 Function names follow the same conventions as variables.  
