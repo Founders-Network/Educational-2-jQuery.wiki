@@ -165,8 +165,8 @@ $('.user-hand, .computer-hand').removeClass('bounce')
 // using an if statement, increment the user's score if they win, or the computer's score if it wins. 
 // and add styles to winning hand and the change the background color.
 // If it is a tie then change the background color as well. 
-$('body').css('background-color', #F9F1A7')  
-
+$('body').css('background-color', #F9F1A7');  
+  
 // create a function that randomly generates the computers choice in the game. 
               function makeComputerChoice() {
 // picks a random number between 1 and 3 (inclusive)
