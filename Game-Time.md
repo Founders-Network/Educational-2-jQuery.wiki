@@ -63,6 +63,11 @@ Remember this html from the last educational?
 		.controls button:active {
 			opacity: 0.5;
 		}
+
+ //Here we are animating html elements, an animation lets an element gradually change from one style to another.  
+ //You can change as many CSS properties as you want and as many times as you want. In order to use the CSS  
+ //animations, you must first specify some keyframes for the animations. Keyframes hold what styles the element will  
+ //have at certain times.  
 		
 		@-webkit-keyframes bounce {
 		  0%, 20%, 50%, 80%, 100% {
@@ -104,12 +109,8 @@ Remember this html from the last educational?
 					animation: bounce 1.5s 3;
 		}
 	   </style>
-        </head>
+      </head>
       <body>
- //Above we are animating html elements, an animation lets an element gradually change from one style to another.  
- //You can change as many CSS properties as you want and as many times as you want. In order to use the CSS  
- //animations, you must first specify some keyframes for the animations. Keyframes hold what styles the element will  
- //have at certain times.  
 	<h1>Rock Paper Scissors!</h1>
 	<div class="hands">
 		<div class="user-hand">
