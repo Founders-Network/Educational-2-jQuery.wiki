@@ -233,7 +233,9 @@ Now lets put everything together and turn the Rock Paper Scissors game above int
 
 From the game-use-this-one.html:  
 
-Remember this html from the last educational?    
+Remember this html from the last educational?  
+
+```html    
 <!DOCTYPE html>
 <html lang="en-US">
 <head>
@@ -398,3 +400,5 @@ Remember this html from the last educational?
 	</script>
 </body>
 </html>
+
+```
