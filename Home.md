@@ -367,15 +367,15 @@ styles the element will have at certain times.
 		//////////////////////////////////////////////////////////////
 		// NOW IT'S YOUR TURN!! THIS IS WHERE YOU WILL BE USING JavaScript AND JQuery TO IMPLEMENT THE 
                 // FUNCTIONALITY AND MAKE IT A FUN AND PRETTY GAME!
-                // 1) Ask the user for their name and change the .user-name
+                // Ask the user for their name and change the .user-name
 		// paragraph to reflect it. If they don't enter a name, keep
 		// asking until they do.
 		//////////////////////////////////////////////////////////////
 		
 		//////////////////////////////////////////////////////////////
-		// 2) Add a click event for the buttons in the .controls div
+		// Add a click event for the buttons in the .controls div
 		// 
-		// 3) When the user clicks a button:
+		// When the user clicks a button:
 		// - clear the previous game
 		// - get the user's choice
 		// - make a random computer choice
