@@ -131,6 +131,6 @@ Functions are a very useful tool in programming.They allow us to basically reuse
 We are also allowed to use function in equations, just like variables. For example, let's take the "calculateSum" function:
 ```javascript
 var z = 5;
-var y = calculateSum(3,6) + calculateSum(1,2) + 1 - y; 
+var y = calculateSum(3,6) + calculateSum(1,2) + 1 - z; 
 ```
 
