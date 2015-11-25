@@ -193,7 +193,7 @@ if (winner == "User") {
 					$('.computer-hand').addClass('bounce');
 					$('body').css('background-color', '#F9B7A7');
 				} else {
-                                       // If it is a tie then change the background color as well. 
+                                  // If it is a tie then change the background color as well. 
 					$('body').css('background-color', '#F9F1A7');
 				}
 			});
