@@ -362,7 +362,11 @@ styles the element will have at certain times.
 	</div>
 	<script src="http://code.jquery.com/jquery-1.11.3.min.js"></script>
 	<script>
+            $(document).ready(function(){ })
 
+        //A page can't be manipulated safely until the document is "ready."  
+        //JQuery detects this state of readiness for you.   
+        //So the event handlers and JQuery doe should be place inside {}.
 
 		//////////////////////////////////////////////////////////////
 		// NOW IT'S YOUR TURN!! THIS IS WHERE YOU WILL BE USING JavaScript AND JQuery TO IMPLEMENT THE 
@@ -406,6 +410,7 @@ styles the element will have at certain times.
 			// ("Tie", "User", or "Computer") based on user and computer
 			//////////////////////////////////////////////////////////////
 		}
+      
 	</script>
 </body>
 </html>
